@@ -1,0 +1,22 @@
+[debug] [2026-04-06T18:12:50.676Z] ----------------------------------------------------------------------
+[debug] [2026-04-06T18:12:50.682Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Lenovo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-04-06T18:12:50.683Z] CLI Version:   15.2.1
+[debug] [2026-04-06T18:12:50.683Z] Platform:      win32
+[debug] [2026-04-06T18:12:50.683Z] Node Version:  v24.13.0
+[debug] [2026-04-06T18:12:50.684Z] Time:          Mon Apr 06 2026 15:12:50 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-04-06T18:12:50.684Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-06T18:12:50.689Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Lenovo\Desktop\Projetos\POEMAS
+
+[debug] [2026-04-06T18:12:55.903Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-04-06T18:12:55.903Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
